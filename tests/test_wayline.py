@@ -8,8 +8,10 @@ import yaml
 from conftest import ROOT
 
 from saga_exec.backends.wayline import analyze, run  # noqa: F401  (run: import must not need kubectl)
-from saga_exec.backends.wayline.convert import Config, convert
+from saga_exec.backends.wayline.convert import OBJECT_KEY_MAX, Config, convert, to_template
+from saga_exec.instance import Instance
 from saga_exec.scheduling import saga_has_capacity_model
+from saga_exec.testbed import load_testbed
 
 EXAMPLES = ROOT / "results" / "examples" / "wayline" / "smoke-diamond"
 SMOKE = ROOT / "graphs" / "smoke.json"
@@ -47,6 +49,28 @@ def test_convert_when_bridge_refuses(tmp_path):
         out = convert(SMOKE, Config(model={"nodes": "capacity"}), tmp_path)
     assert (out / "template.yml").exists() and (out / "request.json").exists()
     assert not (out / "prediction.json").exists()
+
+
+def test_runtime_is_an_integer_and_the_profile_stays_exact(tmp_path):
+    """The ODAG CRD rejects decimal runtimes; SAGA reads the exact ones from runtimeProfile."""
+    out = convert(SMOKE, Config(sec_per_cost=0.3), tmp_path)          # a: 2.0 -> 0.6 s, d: 1.0 -> 0.3 s
+    tasks = {t["name"]: t for t in yaml.safe_load((out / "template.yml").read_text())["spec"]["tasks"]}
+    assert all(type(t["runtime"]) is int and t["runtime"] >= 1 for t in tasks.values())
+    assert tasks["a"]["runtimeProfile"]["cse-lambda1"] == pytest.approx(0.6)
+    assert tasks["d"]["runtimeProfile"]["cse-lambda1"] == pytest.approx(0.3)
+
+
+def test_object_keys_must_fit_the_data_agent():
+    """The data agent rejects keys ("<producer>.to-<consumer>") over 63 characters."""
+    def template(producer: str, consumer: str) -> dict:
+        inst = Instance("keys", {producer: 1.0, consumer: 1.0}, [(producer, consumer, 1.0)])
+        return to_template(inst, Config(), load_testbed())
+
+    consumer = "b" * 30
+    longest = "a" * (OBJECT_KEY_MAX - len(f".to-{consumer}"))
+    template(longest, consumer)                                       # exactly 63: accepted
+    with pytest.raises(ValueError, match="object key"):
+        template(longest + "a", consumer)                             # 64: rejected
 
 
 def test_config_validation():

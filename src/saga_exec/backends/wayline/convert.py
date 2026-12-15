@@ -61,6 +61,7 @@ IMAGE = "cse-lambda1:5000/wl-fidelity-task:saga-exec-940910d"
 NAMESPACE = "wl-runs"
 CONFIGMAP_NAME = "wl-network-profile"   # wayline bandwidth.go
 CONFIGMAP_NAMESPACE = "wl-system"
+OBJECT_KEY_MAX = 63   # longest object key the data agent accepts (nameRe)
 
 
 @dataclass(frozen=True)
@@ -116,6 +117,9 @@ def to_template(inst: Instance, cfg: Config, tb: Testbed) -> dict:
     outputs: dict[str, list[tuple[str, int]]] = {}
     for ins in inputs.values():
         for src, obj, nbytes in ins:
+            key = f"{src}.{obj}"
+            if len(key) > OBJECT_KEY_MAX:
+                raise ValueError(f"object key {key!r} is {len(key)} chars; the data agent allows {OBJECT_KEY_MAX}")
             outputs.setdefault(src, []).append((obj, nbytes))
     rts = runtimes(inst, tb, sched)
 
@@ -137,7 +141,7 @@ def to_template(inst: Instance, cfg: Config, tb: Testbed) -> dict:
             "command": ["python", "task.py"],
             "dependencies": [p for p, _, _ in task_inputs_],
             "resources": {"cpu": cfg.cpu, "memory": memory},
-            "runtime": seconds,
+            "runtime": max(1, round(seconds)),
             "runtimeProfile": profile,
             "env": [
                 {"name": "FID_MODE", "value": cfg.mode},
