@@ -59,7 +59,7 @@ def build_chain_template(machine: str, size: int, case: str, consumer_machine: s
 
     def task(name, deps, node, outputs=(), inputs=()):
         t = {"name": name, "image": IMAGE, "command": ["python", "task.py"], "dependencies": list(deps),
-             "resources": {"cpu": "1", "memory": f"{512 + 2 * size // 2**20 + 1}Mi"},
+             "resources": {"cpu": "2", "memory": f"{512 + 2 * size // 2**20 + 1}Mi"},
              "constraints": {"nodeNames": [node]},
              "env": [{"name": "FID_MODE", "value": "sleep"}, {"name": "FID_SECONDS", "value": "0"},
                      {"name": "FID_SPEED", "value": f"{node}=1.0"}, {"name": "FID_HASH_RATE", "value": "0"},
