@@ -73,7 +73,7 @@ class Config:
     speed: dict[str, float] = field(default_factory=dict)   # overrides machines.yaml speeds
     sec_per_cost: float = 1.0
     bytes_per_size: float = 1.0
-    cpu: str = "2"                  # CPU request per task (pod resources; SAGA's cores model ignores it)
+    cpu: str = "2"                  # CPU request per task: 1 physical core (full-pcpus-only rejects odd counts)
     hash_rate: float = 0.0          # cpu mode: hashes/s of the reference machine (speed 1.0)
     memory: str | None = None       # e.g. "2Gi" for every task; None = calculated per task
     options: dict = field(default_factory=dict)   # SAGA scheduler constructor options
