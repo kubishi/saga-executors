@@ -106,4 +106,30 @@ calibration:
           cores: 14
           python: 3.12.8
           openssl: OpenSSL 3.0.15 3 Sep 2024
+    k8s:
+      measured: '2026-12-15T17:56:52'
+      method: chained sha256 (task/fidelity_core.hash_loop) in task.pyz; single =
+        1 process on 1 core, loaded = 1 process per physical core of the allocation,
+        each pinned to its 2 threads
+      basis: loaded
+      reference: cse-lambda1
+      hash_rate: 5183486.7
+      speed:
+        cse-lambda1: 1.0
+        cse-isha: 0.8054
+      machines:
+        cse-lambda1:
+          single: 5294018.7
+          loaded: 5183486.7
+          loaded_min_process: 4674950.7
+          cores: 14
+          python: 3.12.8
+          openssl: OpenSSL 3.0.15 3 Sep 2024
+        cse-isha:
+          single: 4118031.0
+          loaded: 4175029.7
+          loaded_min_process: 4014231.3
+          cores: 14
+          python: 3.12.8
+          openssl: OpenSSL 3.0.15 3 Sep 2024
 # END calibration
