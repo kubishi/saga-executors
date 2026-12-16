@@ -48,21 +48,18 @@ partitions:
     # see testbed/slurm/nfs.md. The default "direct" transport needs no shared FS.
     shared_workdir: /srv/saga-exec
   k8s:
-    cores: "18-31"       # intended; NOT pinned (no static CPU manager / reservedSystemCPUs)
+    cores: "18-31"       # 14 cores; Linux CPUs 18-31,50-63
+    linux_cpus: "18-31,50-63"
     enforced_by: >-
-      kubelet systemReserved cpu 48 + kubeReserved cpu 4 (testbed/k8s/kubeadm)
-      -> 64 - 52 = 12 allocatable CPUs (hardware threads), not tied to cores 18-31.
-      From the kubeadm config used on cse-lambda1; cse-isha not verified.
-    task_unit: 'cpu: "1" (1 hardware thread) per task'
-    # What SAGA sees: saga_nodes_per_machine cores per machine (sent explicitly in
-    # the request's model.cores, so it does not depend on the cluster's free CPU).
-    saga_nodes_per_machine: 8    # Nick's C in the smoke runs; must fit allocatable CPU
-    # The controller reports each node's allocatable CPU minus non-Wayline pod
-    # requests as cpuMillis; our requests carry it but the cores model ignores it.
-    # UNVERIFIED (12 allocatable on lambda1 before system pods; isha not checked);
-    # analyze.py warns if status.scheduling.externalNodeCPUMillis differs.
-    saga_cpu_millis: {cse-lambda1: 12000, cse-isha: 12000}
-    task_cpu: "1"                # 1 hardware thread
+      kubelet static CPU manager, full-pcpus-only, reservedSystemCPUs 0-17,32-49
+      (both nodes, 2026-12-15) -> 28 allocatable CPUs. Exclusive among pods only:
+      Docker containers and host processes can still use these cores.
+    task_unit: 'cpu: "2" (1 physical core, both hardware threads) per task'
+    # What SAGA sees. 13, not 14: system pods on cse-lambda1 request 1.15 CPUs.
+    saga_nodes_per_machine: 13
+    # Free CPU with testbed/k8s/reserve-cpu.yml applied: 13 cores x 2 CPUs.
+    saga_cpu_millis: {cse-lambda1: 26000, cse-isha: 26000}
+    task_cpu: "2"                # 1 physical core
 
 network:
   # iperf3 pod-to-pod, 10 s, first 2 s omitted, measured 2026-10-27 (Nick).

@@ -33,7 +33,7 @@ def test_legacy_machines_view():
     m = load_machines(MACHINES)
     assert m.link("cse-isha", "cse-lambda1") == 117_000_000
     assert m.local_bandwidth == math.inf
-    assert m.cores == {"slurm": 14, "k8s": 8}
+    assert m.cores == {"slurm": 14, "k8s": 13}
 
 
 @pytest.mark.parametrize("path", sorted((ROOT / "graphs").glob("*.json")), ids=lambda p: p.name)
