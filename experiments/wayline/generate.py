@@ -13,14 +13,22 @@ The last argument is where its output goes, so use subfolders to organize them.
 from pathlib import Path
 
 from saga_exec.backends.wayline.convert import Config, convert
+from saga_exec.testbed import load_testbed
 
 ROOT = Path(__file__).resolve().parents[2]   # repo root
 GRAPHS = ROOT / "graphs"
 OUT = ROOT / "results" / "wayline"
 
-convert(GRAPHS / "smoke.json", Config(scheduler="heft"), OUT)
-convert(GRAPHS / "smoke.json", Config(scheduler="cpop"), OUT)
+# Slurm's speeds (machines.yaml) and hash rate, so both systems get the same schedules and work.
+HASH_RATE = load_testbed().hash_rate("slurm")
 
-# A whole dataset, all with the same settings:
-# for graph in (GRAPHS / "wfcommons").glob("*.json"):
-#     convert(graph, Config(scheduler="heft", enact_order="none"), OUT / "wfcommons")
+for scheduler in ("heft", "cpop"):
+    for mode in ("sleep", "cpu"):
+        convert(GRAPHS / "smoke.json", Config(scheduler=scheduler, mode=mode, hash_rate=HASH_RATE), OUT)
+
+# E3: the same WfCommons graphs Slurm ran (experiments/slurm/e3/).
+for graph in sorted(GRAPHS.glob("e3-*.json")):
+    for scheduler in ("heft", "cpop"):
+        for mode in ("sleep", "cpu"):
+            cfg = Config(scheduler=scheduler, mode=mode, hash_rate=HASH_RATE, memory="1536Mi")
+            convert(graph, cfg, OUT / "e3")
