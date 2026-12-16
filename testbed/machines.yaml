@@ -48,17 +48,19 @@ partitions:
     # see testbed/slurm/nfs.md. The default "direct" transport needs no shared FS.
     shared_workdir: /srv/saga-exec
   k8s:
-    cores: "18-31"       # 14 cores; Linux CPUs 18-31,50-63
-    linux_cpus: "18-31,50-63"
+    cores: "3,18-31"     # 15 cores, 14 used for tasks
+    linux_cpus: "3,18-31,35,50-63"
     enforced_by: >-
-      kubelet static CPU manager, full-pcpus-only, reservedSystemCPUs 0-17,32-49
-      (both nodes, 2026-12-15) -> 28 allocatable CPUs. Exclusive among pods only:
-      Docker containers and host processes can still use these cores.
+      kubelet static CPU manager, full-pcpus-only, reservedSystemCPUs
+      0-2,4-17,32-34,36-49 (both nodes, 2026-12-15) -> 30 allocatable CPUs.
+      Exclusive among pods only: Docker containers and host processes can still
+      use these cores.
     task_unit: 'cpu: "2" (1 physical core, both hardware threads) per task'
-    # What SAGA sees. 13, not 14: system pods on cse-lambda1 request 1.15 CPUs.
-    saga_nodes_per_machine: 13
-    # Free CPU with testbed/k8s/reserve-cpu.yml applied: 13 cores x 2 CPUs.
-    saga_cpu_millis: {cse-lambda1: 26000, cse-isha: 26000}
+    # What SAGA sees. 14, the same as Slurm, so both get the same schedules. The
+    # 15th core covers the 1.15 CPUs that system pods on cse-lambda1 request.
+    saga_nodes_per_machine: 14
+    # Free CPU with testbed/k8s/reserve-cpu.yml applied: 14 cores x 2 CPUs.
+    saga_cpu_millis: {cse-lambda1: 28000, cse-isha: 28000}
     task_cpu: "2"                # 1 physical core
 
 network:

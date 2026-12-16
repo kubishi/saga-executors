@@ -24,7 +24,7 @@ def test_template_asks_saga_in_the_cluster(tmp_path):
     assert spec["scheduler"] == "saga/cpop"
     assert spec["schedulerConfig"]["enactOrder"] == "none"
     assert spec["schedulerConfig"]["model"]["nodeModel"] == "cores"
-    assert spec["schedulerConfig"]["model"]["cores"] == {"cse-isha": 13, "cse-lambda1": 13}
+    assert spec["schedulerConfig"]["model"]["cores"] == {"cse-isha": 14, "cse-lambda1": 14}
     assert spec["profiling"]["runtimeSource"] == "manual"
     assert spec["profiling"]["bandwidthSource"] == "external"
     for task in spec["tasks"]:
@@ -36,7 +36,7 @@ def test_template_asks_saga_in_the_cluster(tmp_path):
     assert cm["data"]["cse-lambda1_to_cse-isha"] == "117000000"
 
     request = json.loads((out / "request.json").read_text())
-    assert [n["cpuMillis"] for n in request["clusterState"]["nodes"]] == [26000, 26000]
+    assert [n["cpuMillis"] for n in request["clusterState"]["nodes"]] == [28000, 28000]
     assert request["dag"]["tasks"][0]["cpuMillis"] == 2000
     prediction = json.loads((out / "prediction.json").read_text())
     assert prediction["request"] == request
@@ -103,7 +103,7 @@ def _status_with_saga(prediction: dict) -> dict:
         "externalAssignments": prediction["response"]["assignments"],
         "externalCostModelFitRMSE": 0.0, "externalCapacityModel": "cores",
         "externalConstraintOverrides": [], "externalSagaVersion": prediction["meta"]["saga_version"],
-        "externalNodeCPUMillis": {"cse-isha": 26000, "cse-lambda1": 26000},
+        "externalNodeCPUMillis": {"cse-isha": 28000, "cse-lambda1": 28000},
     }
     return status
 
