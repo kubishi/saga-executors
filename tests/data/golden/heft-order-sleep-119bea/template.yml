@@ -30,6 +30,8 @@ spec:
       intraBandwidth:
         cse-isha: 1000000000000.0
         cse-lambda1: 1000000000000.0
+  realizationPolicy:
+    revise: false
   profiling:
     enabled: false
     runtimeSource: manual

@@ -19,6 +19,8 @@ spec:
   scheduler: saga/heft
   schedulerConfig:
     enactOrder: none
+  realizationPolicy:
+    revise: false
   profiling:
     enabled: false
     runtimeSource: manual

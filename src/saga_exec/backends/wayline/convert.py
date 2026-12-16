@@ -192,6 +192,8 @@ def to_template(inst: Instance, cfg: Config, tb: Testbed) -> dict:
         "spec": {
             "scheduler": f"saga/{cfg.scheduler}",
             "schedulerConfig": scheduler_config,
+            # Keep SAGA's placement: by default the controller moves waiting tasks off a congested link.
+            "realizationPolicy": {"revise": False},
             "profiling": {
                 "enabled": False,
                 "runtimeSource": "manual",

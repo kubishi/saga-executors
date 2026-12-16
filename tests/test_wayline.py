@@ -143,3 +143,14 @@ def test_fallback_runs_are_rejected(tmp_path):
     status["status"]["scheduling"] = {"requested": "random", "used": "random"}
     with pytest.raises(analyze.RejectedRun, match="not a SAGA scheduler"):
         analyze.prediction_from_status(status)
+
+
+def test_runs_whose_tasks_wayline_moved_are_rejected(tmp_path):
+    out = convert(SMOKE, Config(), tmp_path)
+    assert yaml.safe_load((out / "template.yml").read_text())["spec"]["realizationPolicy"] == {"revise": False}
+    status = _status_with_saga(json.loads((out / "prediction.json").read_text()))
+    analyze.prediction_from_status(status)                            # nothing moved: accepted
+    status["status"]["recovery"] = [{"reason": "degraded link", "plan": {
+        "moved": [{"task": "b", "from": "cse-lambda1", "to": "cse-isha"}]}}]
+    with pytest.raises(analyze.RejectedRun, match="moved 1 task"):
+        analyze.prediction_from_status(status)

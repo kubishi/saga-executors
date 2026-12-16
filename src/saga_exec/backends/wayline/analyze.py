@@ -186,6 +186,9 @@ def prediction_from_status(status: dict) -> dict:
     if "externalAssignments" not in sch:
         raise RejectedRun(f"{name}: status.scheduling has no externalAssignments; the controller "
                           "must be built from Wayline's saga-executor branch")
+    moved = [m["task"] for r in status["status"].get("recovery") or [] for m in r.get("plan", {}).get("moved") or []]
+    if moved:
+        raise RejectedRun(f"{name}: Wayline moved {len(moved)} tasks off SAGA's machine during the run")
     return prediction_from_assignments(sch["externalAssignments"], sch["externalEstimatedMakespan"], {
         "source": "wayline-status",
         "run": name,
