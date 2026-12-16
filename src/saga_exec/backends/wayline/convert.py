@@ -57,7 +57,7 @@ from saga_exec.scheduling import (
 from saga_exec.testbed import Testbed, load_testbed
 
 # Task image built from task/ with the deployed Wayline commit (testbed/k8s/README.md).
-IMAGE = "cse-lambda1:5000/wl-fidelity-task:saga-exec-c5b361b"
+IMAGE = "cse-lambda1:5000/wl-fidelity-task:saga-exec-37dd5e2"
 NAMESPACE = "wl-runs"
 CONFIGMAP_NAME = "wl-network-profile"   # wayline bandwidth.go
 CONFIGMAP_NAMESPACE = "wl-system"

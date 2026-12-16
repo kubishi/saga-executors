@@ -10,7 +10,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: calibrate
-    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-c5b361b
+    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-37dd5e2
     command: ["python", "task.py", "calibrate", "--seconds", "10", "--reps", "10"]
     resources:
       requests: {cpu: "28", memory: 1Gi}
@@ -27,7 +27,7 @@ spec:
   restartPolicy: Never
   containers:
   - name: calibrate
-    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-c5b361b
+    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-37dd5e2
     command: ["python", "task.py", "calibrate", "--seconds", "10", "--reps", "10"]
     resources:
       requests: {cpu: "28", memory: 1Gi}
