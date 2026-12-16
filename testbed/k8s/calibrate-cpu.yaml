@@ -1,0 +1,34 @@
+# Hash rate per core on each machine: 1 core busy, then all 14 (saga_exec.calibrate.cpu).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: calibrate-lambda1
+  namespace: wl-runs
+spec:
+  hostname: cse-lambda1
+  nodeSelector: {kubernetes.io/hostname: cse-lambda1}
+  restartPolicy: Never
+  containers:
+  - name: calibrate
+    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-c5b361b
+    command: ["python", "task.py", "calibrate", "--seconds", "10", "--reps", "10"]
+    resources:
+      requests: {cpu: "28", memory: 1Gi}
+      limits:   {cpu: "28", memory: 1Gi}
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: calibrate-isha
+  namespace: wl-runs
+spec:
+  hostname: cse-isha
+  nodeSelector: {kubernetes.io/hostname: cse-isha}
+  restartPolicy: Never
+  containers:
+  - name: calibrate
+    image: cse-lambda1:5000/wl-fidelity-task:saga-exec-c5b361b
+    command: ["python", "task.py", "calibrate", "--seconds", "10", "--reps", "10"]
+    resources:
+      requests: {cpu: "28", memory: 1Gi}
+      limits:   {cpu: "28", memory: 1Gi}
