@@ -54,6 +54,15 @@ def test_machines_yaml_update_keeps_the_file(tmp_path):
         return [ln for ln in t.split(cpu.BEGIN)[0].rstrip().splitlines() if "    speed:" not in ln]
     assert rest(path.read_text()) == rest(original)
 
+def test_k8s_calibration_leaves_slurms_numbers_alone(tmp_path):
+    path = tmp_path / "machines.yaml"
+    path.write_text((ROOT / "testbed" / "machines.yaml").read_text())
+    before = load_testbed(path)
+    cpu.update_machines_yaml(ROWS, path, set_speed=False, backend="k8s")
+    after = load_testbed(path)
+    assert after.hash_rate("k8s") == 1.6e6
+    assert after.calibration["cpu"]["k8s"]["speed"] == {"cse-lambda1": 1.0, "cse-isha": 0.75}
+    assert after.speed == before.speed and after.hash_rate("slurm") == before.hash_rate("slurm")
 
 def test_hash_rate_worker_runs(tmp_path):
     """task.pyz calibrate on ONE cpu, briefly (this may run on a shared machine)."""

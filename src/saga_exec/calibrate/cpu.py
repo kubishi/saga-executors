@@ -129,12 +129,12 @@ def set_machine_speed(text: str, machine: str, speed: float, note: str) -> str:
 
 
 def update_machines_yaml(rows: list[dict], path: Path = DEFAULT_MACHINES_YAML, *, basis: str = "loaded",
-                         set_speed: bool = True) -> dict:
+                         set_speed: bool = True, backend: str = "slurm") -> dict:
     tb = load_testbed(path)
     missing = set(tb.machines) - {r["machine"] for r in rows}
     if missing:
         raise ValueError(f"no results for {sorted(missing)}")
-    cal = summarize(rows, basis=basis, reference=tb.machines[0])
+    cal = summarize(rows, basis=basis, reference=tb.machines[0], backend=backend)
     path.write_text(apply_to_yaml(path.read_text(), cal, set_speed=set_speed))
     load_testbed(path)                                  # still valid
     return cal
@@ -202,11 +202,14 @@ def main() -> None:
     ap.add_argument("--no-set-speed", action="store_true", help="only write the calibration block")
     ap.add_argument("--task-python", default="$HOME/.local/bin/python3.12")
     ap.add_argument("--apply", type=Path, help="results.jsonl of an earlier job: only update machines.yaml")
+    ap.add_argument("--backend", choices=("slurm", "k8s"), default="slurm", help="whose results these are")
     ap.add_argument("--inside", type=Path, help=argparse.SUPPRESS)
     ap.add_argument("--cpus", type=int, default=2, help=argparse.SUPPRESS)
     args = ap.parse_args()
     if args.inside:
         return run_inside(args.inside, args.seconds, args.reps, args.task_python, args.cpus)
+    if args.backend == "k8s" and not args.apply:
+        sys.exit("k8s: run testbed/k8s/calibrate-cpu.yaml, save the pods' logs, then pass them with --apply")
     path = args.apply or submit(args)
     rows = read_rows(path) if path.exists() else []
     if not rows:
@@ -214,7 +217,10 @@ def main() -> None:
     for r in rows:
         print(f"{r['machine']:<14} python {r['python']:<8} cores {r['cores']:>3}  "
               f"single {r['single']:>12,.0f}/s  loaded {r['loaded']:>12,.0f}/s")
-    cal = update_machines_yaml(rows, basis=args.basis, set_speed=not args.no_set_speed)
+    
+    # machines.<m>.speed is shared, and Slurm's: k8s results only go in calibration.cpu.k8s.
+    set_speed = args.backend == "slurm" and not args.no_set_speed
+    cal = update_machines_yaml(rows, basis=args.basis, set_speed=set_speed, backend=args.backend)
     print(f"hash_rate (FID_HASH_RATE) {cal['hash_rate']:,.0f}/s, speeds {cal['speed']} -> {DEFAULT_MACHINES_YAML}")
 
 
