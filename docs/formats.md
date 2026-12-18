@@ -216,7 +216,8 @@ work starts after t0.
 
 **Per task.** `start` / `end` (= `times.task_start` / `task_end`): the task
 program's `taskStartUnix` / `closeUnix` (Wayline: the SDK's `taskStartTime` /
-`taskCloseTime`). `times.work_start` / `work_end` are taken immediately around
+`taskCloseTime`; if the status lacks them, `runStartUnix` / `closeStartUnix` from the
+task's log line, with the tasks listed in `meta.task_times_from_logs`). `times.work_start` / `work_end` are taken immediately around
 `do_work()` (pure work: no input reads, no payload generation, no sends), and
 `durations.work` is the compute to compare with SAGA's runtime. `inputs[]` /
 `outputs[]` give each read (start/end) and each output's payload generation and

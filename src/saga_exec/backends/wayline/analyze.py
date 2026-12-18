@@ -21,11 +21,13 @@ Usage: uv run saga-wayline-analyze results/wayline/<graph>/<run name>/runs/<odag
 
 Times come from the SDK (taskStartTime / taskCloseTime, sub-millisecond), and
 time 0 is the first task's start, to match SAGA's time 0. status.makespan is not
-used: it is whole seconds and starts at the first pod.
+used: it is whole seconds and starts at the first pod. When the status lacks a
+task's times (the controller got no answer from the data agent), they are read
+from its FID_TIMELINE line instead and the run's meta says so.
 """
 import json
 import sys
-from datetime import datetime
+from datetime import UTC, datetime
 from pathlib import Path
 
 import matplotlib
@@ -49,6 +51,11 @@ def parse_time(s: str) -> float:
     return datetime.fromisoformat(s).timestamp()
 
 
+def format_time(unix: float) -> str:
+    """Unix seconds -> RFC 3339 in UTC, the inverse of parse_time."""
+    return datetime.fromtimestamp(unix, UTC).isoformat().replace("+00:00", "Z")
+
+
 def timelines_from_logs(text: str) -> dict[str, dict]:
     """The task core's "FID_TIMELINE {json}" lines (task/fidelity_core.py), one per
     task, from the pod logs run.py saves (logs.txt). Empty for images built before
@@ -65,6 +72,32 @@ def timelines_from_logs(text: str) -> dict[str, dict]:
         if isinstance(rec, dict) and rec.get("task"):
             out[rec["task"]] = rec
     return out
+
+
+def fill_times_from_logs(tasks: list[dict], timelines: dict[str, dict]) -> tuple[list[dict], list[str]]:
+    """Give tasks without SDK times the ones from their own FID_TIMELINE line.
+
+    The task core records its start a few ms after the SDK does, and its close at
+    the same moment. On 103 E3 runs that had both, makespans differed by < 6 ms.
+
+    Args:
+        tasks: status.tasks entries. Not modified.
+        timelines: task name -> FID_TIMELINE record (timelines_from_logs).
+
+    Returns:
+        The tasks, with missing times filled in where the logs have them, and the
+        names of the filled tasks.
+    """
+    out, filled = [], []
+    for t in tasks:
+        if "taskStartTime" not in t or "taskCloseTime" not in t:
+            timeline = (timelines.get(t["name"]) or {}).get("timeline") or {}
+            start, close = timeline.get("runStartUnix"), timeline.get("closeStartUnix")
+            if start and close:
+                t = {**t, "taskStartTime": format_time(start), "taskCloseTime": format_time(close)}
+                filled.append(t["name"])
+        out.append(t)
+    return out, filled
 
 
 def spec_edges(status: dict) -> list[tuple]:
@@ -133,16 +166,19 @@ def actual_from_status(status: dict, logs: str | None = None, clocks: dict | Non
 
     Task start/end are the SDK's taskStartTime / taskCloseTime; the exact work,
     per-input and per-output times come from the task core's FID_TIMELINE lines in
-    the pod logs (logs.txt), when the task image has them. Wayline only knows which
+    the pod logs (logs.txt), when the task image has them. Those lines also replace
+    missing SDK times (meta.task_times_from_logs). Wayline only knows which
     machine ran a task, not which core, so "node" is the machine and "core" None.
     """
     if status["status"].get("phase") != "Succeeded":
         raise ValueError(f"{status['metadata']['name']} did not succeed")
-    tasks = status["status"]["tasks"]
+    timelines = timelines_from_logs(logs or "")
+    tasks, filled = fill_times_from_logs(status["status"]["tasks"], timelines)
     missing = [t["name"] for t in tasks if "taskStartTime" not in t or "taskCloseTime" not in t]
     if missing:
-        raise ValueError(f"no SDK timestamps for tasks {missing}")
-    timelines = timelines_from_logs(logs or "")
+        raise ValueError(f"no timestamps in the status or the logs for tasks {missing}")
+    if filled:
+        print(f"  note: {len(filled)} of {len(tasks)} tasks had no times in the status; read from logs.txt")
     starts = {t["name"]: parse_time(t["taskStartTime"]) for t in tasks}
     t0 = min(starts.values())
     norm = {}
@@ -164,7 +200,8 @@ def actual_from_status(status: dict, logs: str | None = None, clocks: dict | Non
     edges = spec_edges(status)
     actual = build_actual(run=status["metadata"]["name"], backend="wayline", transport="wayline", tasks=norm,
                           edges=edges, observations=wayline_observations(status, edges),
-                          clocks=clocks or {"how": "not recorded; see docs/formats.md (Clocks)"})
+                          clocks=clocks or {"how": "not recorded; see docs/formats.md (Clocks)"},
+                          meta={"task_times_from_logs": sorted(filled)} if filled else None)
     actual["t0"] = next(t["taskStartTime"] for t in tasks if starts[t["name"]] == t0)
     actual["makespan_from_odag_start"] = (max(parse_time(t["taskCloseTime"]) for t in tasks)
                                           - parse_time(status["status"]["startTime"]))

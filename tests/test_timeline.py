@@ -409,6 +409,28 @@ def test_wayline_actual_from_synthetic_status():
     assert old["tasks"]["c"]["times"]["work_start"] is None and "note" in old["edges"]["a->c"]
 
 
+def test_wayline_times_from_logs_when_the_status_has_none():
+    status, logs = synthetic_wayline()
+    ends = {"a": 2.5, "b": 5.0, "c": 6.0, "d": 8.0}
+    for task, end in ends.items():                            # the synthetic lines have no close time
+        logs = "\n".join(line.replace('"closeStartUnix": null', f'"closeStartUnix": {T + end}')
+                         if f'"task": "{task}"' in line else line for line in logs.splitlines())
+    complete = analyze.actual_from_status(status, logs)
+    assert "task_times_from_logs" not in (complete.get("meta") or {})
+
+    for t in status["status"]["tasks"]:
+        for key in ("taskStartTime", "taskCloseTime", "computeSeconds", "inputReadSeconds", "handoffSeconds"):
+            t.pop(key)
+    a = analyze.actual_from_status(status, logs)
+    assert a["meta"]["task_times_from_logs"] == ["a", "b", "c", "d"]
+    assert a["t0_unix"] == pytest.approx(T + 0.01)            # the task core starts just after the SDK
+    assert a["makespan"] == pytest.approx(complete["makespan"] - 0.01)
+    assert "taskStartTime" not in status["status"]["tasks"][0]   # the input is not modified
+
+    with pytest.raises(ValueError, match=r"\['d'\]"):        # still refused if a task has neither
+        analyze.actual_from_status(status, "\n".join(logs.splitlines()[:3]))
+
+
 def test_existing_wayline_example_still_parses():
     ex = sorted((ROOT / "results" / "examples" / "wayline").glob("*/*/runs/*/status.json"))
     assert ex
