@@ -32,3 +32,10 @@ for graph in sorted(GRAPHS.glob("e3-*.json")):
         for mode in ("sleep", "cpu"):
             cfg = Config(scheduler=scheduler, mode=mode, hash_rate=HASH_RATE, memory="1536Mi")
             convert(graph, cfg, OUT / "e3")
+
+# Batch 2: long tasks (about 60 s on average), real compute only.
+# The graphs come from make_long_graphs.py.
+for graph in sorted(GRAPHS.glob("long-*.json")):
+    for scheduler in ("heft", "cpop"):
+        cfg = Config(scheduler=scheduler, mode="cpu", hash_rate=HASH_RATE, memory="1536Mi")
+        convert(graph, cfg, OUT / "long")

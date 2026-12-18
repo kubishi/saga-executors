@@ -1,0 +1,1232 @@
+{
+  "name": "long-genome-l",
+  "source": "e3-genome-l-g2-lo.json, task times x30, file sizes x1",
+  "tasks": {
+    "individuals-1": 62.84246511,
+    "individuals-2": 67.43530224,
+    "individuals-3": 67.0122015,
+    "individuals-4": 63.37982787,
+    "individuals-5": 64.27570851,
+    "individuals-6": 66.08899737,
+    "individuals-7": 62.69259969,
+    "individuals-8": 68.66072121,
+    "individuals-9": 67.48746537,
+    "individuals-10": 62.85654087,
+    "individuals-11": 59.78636958,
+    "individuals-12": 61.22209692,
+    "individuals-13": 63.00061038,
+    "individuals-14": 62.0509107,
+    "individuals-15": 45.376104960000006,
+    "individuals-16": 44.757599580000004,
+    "individuals-17": 42.03766629,
+    "individuals-18": 75.28377951,
+    "individuals-19": 62.17428056999999,
+    "individuals-20": 68.67148503,
+    "individuals-21": 68.87848145999999,
+    "individuals-22": 62.32331802,
+    "individuals-23": 63.63567549,
+    "individuals-24": 72.44627222999999,
+    "individuals-25": 67.44275412,
+    "individuals-merge-26": 75.29785527,
+    "sifting-27": 12.587867880000001,
+    "individuals-28": 71.51561619,
+    "individuals-29": 70.24134609000001,
+    "individuals-30": 74.81017164,
+    "individuals-31": 71.8526064,
+    "individuals-32": 74.9989524,
+    "individuals-33": 75.68783658000001,
+    "individuals-34": 75.44523672,
+    "individuals-35": 74.63381067,
+    "individuals-36": 75.30116721,
+    "individuals-37": 71.73917235,
+    "individuals-38": 72.09023832,
+    "individuals-39": 71.73751638,
+    "individuals-40": 62.52120663,
+    "individuals-41": 58.52700318,
+    "individuals-42": 65.36036988,
+    "individuals-43": 43.88324661,
+    "individuals-44": 53.57896014,
+    "individuals-45": 55.73503512,
+    "individuals-46": 60.36099171,
+    "individuals-47": 61.32890709000001,
+    "individuals-48": 51.2506641,
+    "individuals-49": 50.17593855,
+    "individuals-50": 44.42226534,
+    "individuals-51": 43.08175635,
+    "individuals-52": 44.58455055,
+    "individuals-merge-53": 75.05525544000001,
+    "sifting-54": 0.42889665000000005,
+    "individuals-55": 56.581236600000004,
+    "individuals-56": 56.548117170000005,
+    "individuals-57": 63.166207529999994,
+    "individuals-58": 64.3576791,
+    "individuals-59": 62.77208631,
+    "individuals-60": 71.42702172,
+    "individuals-61": 71.17531404,
+    "individuals-62": 70.37713575,
+    "individuals-63": 68.40818555999999,
+    "individuals-64": 68.73606792,
+    "individuals-65": 66.18007580999999,
+    "individuals-66": 61.20802116000001,
+    "individuals-67": 66.49553838,
+    "individuals-68": 63.94617015,
+    "individuals-69": 65.15502939000001,
+    "individuals-70": 57.00599331,
+    "individuals-71": 56.13329628,
+    "individuals-72": 57.51023664,
+    "individuals-73": 48.69384402,
+    "individuals-74": 50.45910969,
+    "individuals-75": 54.6594816,
+    "individuals-76": 63.542941080000006,
+    "individuals-77": 41.96149158,
+    "individuals-78": 43.64313072,
+    "individuals-79": 46.64292321,
+    "individuals-merge-80": 75.62490966,
+    "sifting-81": 0.31215063,
+    "individuals-82": 41.61373755,
+    "individuals-83": 41.5359069,
+    "individuals-84": 41.89856466,
+    "individuals-85": 41.835637739999996,
+    "individuals-86": 41.34795414,
+    "individuals-87": 41.96894346,
+    "individuals-88": 40.94306907,
+    "individuals-89": 42.158552220000004,
+    "individuals-90": 67.26970509,
+    "individuals-91": 68.41563740999999,
+    "individuals-92": 67.18525053,
+    "individuals-93": 67.20760616999999,
+    "individuals-94": 66.91035927,
+    "individuals-95": 64.87185825,
+    "individuals-96": 71.78967948,
+    "individuals-97": 68.45455275,
+    "individuals-98": 67.23161775,
+    "individuals-99": 67.0486329,
+    "individuals-100": 41.40094521,
+    "individuals-101": 41.09790243,
+    "individuals-102": 41.26267158,
+    "individuals-103": 66.71578260000001,
+    "individuals-104": 42.97991412,
+    "individuals-105": 43.16372694,
+    "individuals-106": 41.91015648,
+    "individuals-merge-107": 73.9498944,
+    "sifting-108": 0.86027724,
+    "mutation-overlap-109": 6.56758326,
+    "frequency-110": 132.48103752,
+    "mutation-overlap-111": 1.5996685499999999,
+    "frequency-112": 128.88261132,
+    "mutation-overlap-113": 52.522450289999995,
+    "frequency-114": 137.14176951,
+    "mutation-overlap-115": 4.298074199999999,
+    "frequency-116": 129.2204295,
+    "mutation-overlap-117": 7.371557429999999,
+    "frequency-118": 129.11196335999998,
+    "mutation-overlap-119": 3.9486642,
+    "frequency-120": 131.66298756,
+    "mutation-overlap-121": 8.37673218,
+    "frequency-122": 129.86625843000002,
+    "mutation-overlap-123": 7.8509612099999995,
+    "frequency-124": 134.32164993,
+    "mutation-overlap-125": 2.2363896,
+    "frequency-126": 130.80850623,
+    "mutation-overlap-127": 44.953832219999995,
+    "frequency-128": 123.57770637,
+    "mutation-overlap-129": 5.0324976,
+    "frequency-130": 128.04717366,
+    "mutation-overlap-131": 7.694471909999999,
+    "frequency-132": 131.0022549,
+    "mutation-overlap-133": 2.67191013,
+    "frequency-134": 133.850526,
+    "mutation-overlap-135": 2.92858572,
+    "frequency-136": 132.64166676000002,
+    "mutation-overlap-137": 7.98426693,
+    "frequency-138": 117.08381388000001,
+    "mutation-overlap-139": 1.65017568,
+    "frequency-140": 73.66175534999999,
+    "mutation-overlap-141": 20.42144139,
+    "frequency-142": 132.33614001,
+    "mutation-overlap-143": 2.5593040499999997,
+    "frequency-144": 133.17488960999998,
+    "mutation-overlap-145": 2.76547251,
+    "frequency-146": 76.6242885,
+    "mutation-overlap-147": 2.72490123,
+    "frequency-148": 116.57625858,
+    "mutation-overlap-149": 4.29973017,
+    "frequency-150": 95.02875651,
+    "mutation-overlap-151": 4.80314553,
+    "frequency-152": 106.29267513,
+    "mutation-overlap-153": 3.37569804,
+    "frequency-154": 103.35498156,
+    "mutation-overlap-155": 17.0192478,
+    "frequency-156": 103.29453861,
+    "mutation-overlap-157": 3.11653848,
+    "frequency-158": 102.72902433,
+    "mutation-overlap-159": 3.31277112,
+    "frequency-160": 106.99646304000001,
+    "mutation-overlap-161": 2.6677701899999997,
+    "frequency-162": 103.07098245,
+    "mutation-overlap-163": 7.3293301799999995,
+    "frequency-164": 109.27011201
+  },
+  "edges": [
+    [
+      "individuals-1",
+      "individuals-merge-26",
+      3078891
+    ],
+    [
+      "individuals-2",
+      "individuals-merge-26",
+      3066976
+    ],
+    [
+      "individuals-3",
+      "individuals-merge-26",
+      3067301
+    ],
+    [
+      "individuals-4",
+      "individuals-merge-26",
+      3080516
+    ],
+    [
+      "individuals-5",
+      "individuals-merge-26",
+      3075100
+    ],
+    [
+      "individuals-6",
+      "individuals-merge-26",
+      3077266
+    ],
+    [
+      "individuals-7",
+      "individuals-merge-26",
+      3079866
+    ],
+    [
+      "individuals-8",
+      "individuals-merge-26",
+      3069142
+    ],
+    [
+      "individuals-9",
+      "individuals-merge-26",
+      3062968
+    ],
+    [
+      "individuals-10",
+      "individuals-merge-26",
+      3078133
+    ],
+    [
+      "individuals-11",
+      "individuals-merge-26",
+      3074558
+    ],
+    [
+      "individuals-12",
+      "individuals-merge-26",
+      3064702
+    ],
+    [
+      "individuals-13",
+      "individuals-merge-26",
+      3081491
+    ],
+    [
+      "individuals-14",
+      "individuals-merge-26",
+      3081491
+    ],
+    [
+      "individuals-15",
+      "individuals-merge-26",
+      3013576
+    ],
+    [
+      "individuals-16",
+      "individuals-merge-26",
+      3040547
+    ],
+    [
+      "individuals-17",
+      "individuals-merge-26",
+      3065568
+    ],
+    [
+      "individuals-18",
+      "individuals-merge-26",
+      3141823
+    ],
+    [
+      "individuals-19",
+      "individuals-merge-26",
+      3079866
+    ],
+    [
+      "individuals-20",
+      "individuals-merge-26",
+      3077266
+    ],
+    [
+      "individuals-21",
+      "individuals-merge-26",
+      3063943
+    ],
+    [
+      "individuals-22",
+      "individuals-merge-26",
+      3073692
+    ],
+    [
+      "individuals-23",
+      "individuals-merge-26",
+      3082574
+    ],
+    [
+      "individuals-24",
+      "individuals-merge-26",
+      3096438
+    ],
+    [
+      "individuals-25",
+      "individuals-merge-26",
+      3058636
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-109",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-110",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-111",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-112",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-113",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-114",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-115",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-116",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-117",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-118",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-119",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-120",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "mutation-overlap-121",
+      2645951
+    ],
+    [
+      "individuals-merge-26",
+      "frequency-122",
+      2645951
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-109",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-110",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-111",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-112",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-113",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-114",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-115",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-116",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-117",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-118",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-119",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-120",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "mutation-overlap-121",
+      160511765
+    ],
+    [
+      "sifting-27",
+      "frequency-122",
+      160511765
+    ],
+    [
+      "individuals-28",
+      "individuals-merge-53",
+      3146805
+    ],
+    [
+      "individuals-29",
+      "individuals-merge-53",
+      3136082
+    ],
+    [
+      "individuals-30",
+      "individuals-merge-53",
+      3156879
+    ],
+    [
+      "individuals-31",
+      "individuals-merge-53",
+      3140415
+    ],
+    [
+      "individuals-32",
+      "individuals-merge-53",
+      3143014
+    ],
+    [
+      "individuals-33",
+      "individuals-merge-53",
+      3153088
+    ],
+    [
+      "individuals-34",
+      "individuals-merge-53",
+      3144314
+    ],
+    [
+      "individuals-35",
+      "individuals-merge-53",
+      3151463
+    ],
+    [
+      "individuals-36",
+      "individuals-merge-53",
+      3151246
+    ],
+    [
+      "individuals-37",
+      "individuals-merge-53",
+      3137382
+    ],
+    [
+      "individuals-38",
+      "individuals-merge-53",
+      3144531
+    ],
+    [
+      "individuals-39",
+      "individuals-merge-53",
+      3140956
+    ],
+    [
+      "individuals-40",
+      "individuals-merge-53",
+      3077050
+    ],
+    [
+      "individuals-41",
+      "individuals-merge-53",
+      3076183
+    ],
+    [
+      "individuals-42",
+      "individuals-merge-53",
+      3070659
+    ],
+    [
+      "individuals-43",
+      "individuals-merge-53",
+      3047371
+    ],
+    [
+      "individuals-44",
+      "individuals-merge-53",
+      3038381
+    ],
+    [
+      "individuals-45",
+      "individuals-merge-53",
+      3025383
+    ],
+    [
+      "individuals-46",
+      "individuals-merge-53",
+      3076075
+    ],
+    [
+      "individuals-47",
+      "individuals-merge-53",
+      3071634
+    ],
+    [
+      "individuals-48",
+      "individuals-merge-53",
+      3069251
+    ],
+    [
+      "individuals-49",
+      "individuals-merge-53",
+      3072284
+    ],
+    [
+      "individuals-50",
+      "individuals-merge-53",
+      3042822
+    ],
+    [
+      "individuals-51",
+      "individuals-merge-53",
+      3031990
+    ],
+    [
+      "individuals-52",
+      "individuals-merge-53",
+      3047154
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-123",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-124",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-125",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-126",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-127",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-128",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-129",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-130",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-131",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-132",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-133",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-134",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "mutation-overlap-135",
+      2648659
+    ],
+    [
+      "individuals-merge-53",
+      "frequency-136",
+      2648659
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-123",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-124",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-125",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-126",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-127",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-128",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-129",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-130",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-131",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-132",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-133",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-134",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "mutation-overlap-135",
+      56710842
+    ],
+    [
+      "sifting-54",
+      "frequency-136",
+      56710842
+    ],
+    [
+      "individuals-55",
+      "individuals-merge-80",
+      3106187
+    ],
+    [
+      "individuals-56",
+      "individuals-merge-80",
+      3106078
+    ],
+    [
+      "individuals-57",
+      "individuals-merge-80",
+      3142906
+    ],
+    [
+      "individuals-58",
+      "individuals-merge-80",
+      3142689
+    ],
+    [
+      "individuals-59",
+      "individuals-merge-80",
+      3136190
+    ],
+    [
+      "individuals-60",
+      "individuals-merge-80",
+      3159912
+    ],
+    [
+      "individuals-61",
+      "individuals-merge-80",
+      3163811
+    ],
+    [
+      "individuals-62",
+      "individuals-merge-80",
+      3165327
+    ],
+    [
+      "individuals-63",
+      "individuals-merge-80",
+      3167927
+    ],
+    [
+      "individuals-64",
+      "individuals-merge-80",
+      3163919
+    ],
+    [
+      "individuals-65",
+      "individuals-merge-80",
+      3153521
+    ],
+    [
+      "individuals-66",
+      "individuals-merge-80",
+      3125467
+    ],
+    [
+      "individuals-67",
+      "individuals-merge-80",
+      3152546
+    ],
+    [
+      "individuals-68",
+      "individuals-merge-80",
+      3149297
+    ],
+    [
+      "individuals-69",
+      "individuals-merge-80",
+      3153629
+    ],
+    [
+      "individuals-70",
+      "individuals-merge-80",
+      3105103
+    ],
+    [
+      "individuals-71",
+      "individuals-merge-80",
+      3109003
+    ],
+    [
+      "individuals-72",
+      "individuals-merge-80",
+      3072067
+    ],
+    [
+      "individuals-73",
+      "individuals-merge-80",
+      3062968
+    ],
+    [
+      "individuals-74",
+      "individuals-merge-80",
+      3076400
+    ],
+    [
+      "individuals-75",
+      "individuals-merge-80",
+      3066435
+    ],
+    [
+      "individuals-76",
+      "individuals-merge-80",
+      3132832
+    ],
+    [
+      "individuals-77",
+      "individuals-merge-80",
+      3056036
+    ],
+    [
+      "individuals-78",
+      "individuals-merge-80",
+      3058961
+    ],
+    [
+      "individuals-79",
+      "individuals-merge-80",
+      3026682
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-137",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-138",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-139",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-140",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-141",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-142",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-143",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-144",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-145",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-146",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-147",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-148",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "mutation-overlap-149",
+      2653316
+    ],
+    [
+      "individuals-merge-80",
+      "frequency-150",
+      2653316
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-137",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-138",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-139",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-140",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-141",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-142",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-143",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-144",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-145",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-146",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-147",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-148",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "mutation-overlap-149",
+      25124833
+    ],
+    [
+      "sifting-81",
+      "frequency-150",
+      25124833
+    ],
+    [
+      "individuals-82",
+      "individuals-merge-107",
+      2989855
+    ],
+    [
+      "individuals-83",
+      "individuals-merge-107",
+      2991480
+    ],
+    [
+      "individuals-84",
+      "individuals-merge-107",
+      2986172
+    ],
+    [
+      "individuals-85",
+      "individuals-merge-107",
+      2983248
+    ],
+    [
+      "individuals-86",
+      "individuals-merge-107",
+      2990072
+    ],
+    [
+      "individuals-87",
+      "individuals-merge-107",
+      2988772
+    ],
+    [
+      "individuals-88",
+      "individuals-merge-107",
+      2990830
+    ],
+    [
+      "individuals-89",
+      "individuals-merge-107",
+      2988122
+    ],
+    [
+      "individuals-90",
+      "individuals-merge-107",
+      3074233
+    ],
+    [
+      "individuals-91",
+      "individuals-merge-107",
+      3089831
+    ],
+    [
+      "individuals-92",
+      "individuals-merge-107",
+      3083332
+    ],
+    [
+      "individuals-93",
+      "individuals-merge-107",
+      3083873
+    ],
+    [
+      "individuals-94",
+      "individuals-merge-107",
+      3089831
+    ],
+    [
+      "individuals-95",
+      "individuals-merge-107",
+      3070442
+    ],
+    [
+      "individuals-96",
+      "individuals-merge-107",
+      3085498
+    ],
+    [
+      "individuals-97",
+      "individuals-merge-107",
+      3091997
+    ],
+    [
+      "individuals-98",
+      "individuals-merge-107",
+      3086040
+    ],
+    [
+      "individuals-99",
+      "individuals-merge-107",
+      3066868
+    ],
+    [
+      "individuals-100",
+      "individuals-merge-107",
+      2988122
+    ],
+    [
+      "individuals-101",
+      "individuals-merge-107",
+      2992455
+    ],
+    [
+      "individuals-102",
+      "individuals-merge-107",
+      2992130
+    ],
+    [
+      "individuals-103",
+      "individuals-merge-107",
+      3089723
+    ],
+    [
+      "individuals-104",
+      "individuals-merge-107",
+      3000253
+    ],
+    [
+      "individuals-105",
+      "individuals-merge-107",
+      2998737
+    ],
+    [
+      "individuals-106",
+      "individuals-merge-107",
+      2988988
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-151",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-152",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-153",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-154",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-155",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-156",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-157",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-158",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-159",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-160",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-161",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-162",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "mutation-overlap-163",
+      2730546
+    ],
+    [
+      "individuals-merge-107",
+      "frequency-164",
+      2730546
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-151",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-152",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-153",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-154",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-155",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-156",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-157",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-158",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-159",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-160",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-161",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-162",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "mutation-overlap-163",
+      52055408
+    ],
+    [
+      "sifting-108",
+      "frequency-164",
+      52055408
+    ]
+  ]
+}

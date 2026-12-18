@@ -1,0 +1,898 @@
+{
+  "name": "long-epigenomics-l",
+  "source": "e3-epigenomics-l-g2-lo.json, task times x30, file sizes x1",
+  "tasks": {
+    "chr21-1": 17.32215822,
+    "fast2bfq-2": 8.741072280000001,
+    "fast2bfq-3": 6.84450684,
+    "fast2bfq-4": 9.11922183,
+    "fast2bfq-5": 8.85451713,
+    "fast2bfq-6": 5.32318212,
+    "fast2bfq-7": 8.90978514,
+    "fast2bfq-8": 9.93660663,
+    "fast2bfq-9": 9.69808152,
+    "fast2bfq-10": 6.678702810000001,
+    "fast2bfq-11": 8.84579061,
+    "fast2bfq-12": 4.98284751,
+    "fast2bfq-13": 8.272748609999999,
+    "fast2bfq-14": 7.17029724,
+    "fast2bfq-15": 6.89686602,
+    "fast2bfq-16": 7.580444040000001,
+    "fast2bfq-17": 7.44954612,
+    "fast2bfq-18": 7.28665092,
+    "fast2bfq-19": 5.0439332100000005,
+    "fast2bfq-20": 8.229115949999999,
+    "fast2bfq-21": 8.738163420000001,
+    "fast2bfq-22": 8.79343146,
+    "fast2bfq-23": 6.23364987,
+    "fast2bfq-24": 6.92886327,
+    "fast2bfq-25": 3.6186002999999998,
+    "fast2bfq-26": 7.43500191,
+    "fast2bfq-27": 8.32510776,
+    "fast2bfq-28": 7.877145990000001,
+    "fast2bfq-29": 7.37391621,
+    "fast2bfq-30": 7.07139657,
+    "fast2bfq-31": 5.049750899999999,
+    "fastqsplit-32": 20.71386879,
+    "filtercontams-33": 6.22783218,
+    "filtercontams-34": 63.857823540000005,
+    "filtercontams-35": 63.744378659999995,
+    "filtercontams-36": 65.09408166,
+    "filtercontams-37": 56.56826376,
+    "filtercontams-38": 65.29770066,
+    "filtercontams-39": 66.00164058,
+    "filtercontams-40": 65.12898777000001,
+    "filtercontams-41": 63.616389569999996,
+    "filtercontams-42": 60.41666262,
+    "filtercontams-43": 65.48677542,
+    "filtercontams-44": 5.6373371400000005,
+    "filtercontams-45": 4.5203415300000005,
+    "filtercontams-46": 4.049109029999999,
+    "filtercontams-47": 4.456347,
+    "filtercontams-48": 44.84271888,
+    "filtercontams-49": 39.70279386,
+    "filtercontams-50": 59.608004369999996,
+    "filtercontams-51": 64.71011442,
+    "filtercontams-52": 42.614545379999996,
+    "filtercontams-53": 43.711179060000006,
+    "filtercontams-54": 40.24092975,
+    "filtercontams-55": 1.9663776600000002,
+    "filtercontams-56": 15.640847130000001,
+    "filtercontams-57": 8.30474586,
+    "filtercontams-58": 8.458914539999999,
+    "filtercontams-59": 3.48188469,
+    "filtercontams-60": 21.85122627,
+    "filtercontams-61": 24.88224036,
+    "filtercontams-62": 30.90354471,
+    "mapmerge-63": 12.438211319999999,
+    "mapmerge-64": 12.44112018,
+    "map-65": 228.8764692,
+    "map-66": 182.26517397,
+    "map-67": 158.36321361,
+    "map-68": 157.95888447000002,
+    "map-69": 173.9458839,
+    "map-70": 160.38485928,
+    "map-71": 164.57650158,
+    "map-72": 178.49531385,
+    "map-73": 171.86606136,
+    "map-74": 162.02253771,
+    "map-75": 179.73448083,
+    "map-76": 225.30150153,
+    "map-77": 155.53872735000002,
+    "map-78": 165.78367131,
+    "map-79": 156.3444768,
+    "map-80": 165.58005231,
+    "map-81": 165.07682253,
+    "map-82": 173.24485281,
+    "map-83": 173.71317648000002,
+    "map-84": 161.44658685,
+    "map-85": 161.11206996,
+    "map-86": 182.88766632,
+    "map-87": 167.63078643,
+    "map-88": 133.43734062000001,
+    "map-89": 202.35655040999998,
+    "map-90": 188.09158587,
+    "map-91": 204.97741767,
+    "map-92": 205.27121079,
+    "map-93": 174.19895319,
+    "map-94": 175.77554594999998,
+    "pileup-95": 67.22917221,
+    "sol2sanger-96": 22.11593097,
+    "sol2sanger-97": 34.14690432,
+    "sol2sanger-98": 30.51666864,
+    "sol2sanger-99": 29.93199126,
+    "sol2sanger-100": 25.30693137,
+    "sol2sanger-101": 20.86512861,
+    "sol2sanger-102": 31.40386566,
+    "sol2sanger-103": 27.962704770000002,
+    "sol2sanger-104": 31.13916096,
+    "sol2sanger-105": 24.51863502,
+    "sol2sanger-106": 30.025074210000003,
+    "sol2sanger-107": 22.677337589999997,
+    "sol2sanger-108": 21.042567990000002,
+    "sol2sanger-109": 22.45044786,
+    "sol2sanger-110": 21.25782237,
+    "sol2sanger-111": 28.137235320000002,
+    "sol2sanger-112": 27.42166002,
+    "sol2sanger-113": 31.61912001,
+    "sol2sanger-114": 31.793650590000002,
+    "sol2sanger-115": 38.39381463,
+    "sol2sanger-116": 30.833732490000003,
+    "sol2sanger-117": 26.60718408,
+    "sol2sanger-118": 23.53253733,
+    "sol2sanger-119": 19.98084042,
+    "sol2sanger-120": 22.99149261,
+    "sol2sanger-121": 23.34346257,
+    "sol2sanger-122": 19.3379862,
+    "sol2sanger-123": 22.854777,
+    "sol2sanger-124": 18.177357960000002,
+    "sol2sanger-125": 18.87838905
+  },
+  "edges": [
+    [
+      "chr21-1",
+      "pileup-95",
+      78986931
+    ],
+    [
+      "fast2bfq-2",
+      "map-65",
+      6874978
+    ],
+    [
+      "fast2bfq-3",
+      "map-66",
+      6141542
+    ],
+    [
+      "fast2bfq-4",
+      "map-67",
+      6159860
+    ],
+    [
+      "fast2bfq-5",
+      "map-68",
+      6159983
+    ],
+    [
+      "fast2bfq-6",
+      "map-69",
+      6285641
+    ],
+    [
+      "fast2bfq-7",
+      "map-70",
+      6255556
+    ],
+    [
+      "fast2bfq-8",
+      "map-71",
+      6349302
+    ],
+    [
+      "fast2bfq-9",
+      "map-72",
+      6387225
+    ],
+    [
+      "fast2bfq-10",
+      "map-73",
+      6395428
+    ],
+    [
+      "fast2bfq-11",
+      "map-74",
+      6603436
+    ],
+    [
+      "fast2bfq-12",
+      "map-75",
+      6579957
+    ],
+    [
+      "fast2bfq-13",
+      "map-76",
+      6768801
+    ],
+    [
+      "fast2bfq-14",
+      "map-77",
+      6678986
+    ],
+    [
+      "fast2bfq-15",
+      "map-78",
+      6723539
+    ],
+    [
+      "fast2bfq-16",
+      "map-79",
+      6807549
+    ],
+    [
+      "fast2bfq-17",
+      "map-80",
+      6602959
+    ],
+    [
+      "fast2bfq-18",
+      "map-81",
+      6503981
+    ],
+    [
+      "fast2bfq-19",
+      "map-82",
+      6449386
+    ],
+    [
+      "fast2bfq-20",
+      "map-83",
+      6382667
+    ],
+    [
+      "fast2bfq-21",
+      "map-84",
+      6306528
+    ],
+    [
+      "fast2bfq-22",
+      "map-85",
+      6207773
+    ],
+    [
+      "fast2bfq-23",
+      "map-86",
+      6207254
+    ],
+    [
+      "fast2bfq-24",
+      "map-87",
+      6655368
+    ],
+    [
+      "fast2bfq-25",
+      "map-88",
+      2860447
+    ],
+    [
+      "fast2bfq-26",
+      "map-89",
+      6630024
+    ],
+    [
+      "fast2bfq-27",
+      "map-90",
+      6502955
+    ],
+    [
+      "fast2bfq-28",
+      "map-91",
+      6464409
+    ],
+    [
+      "fast2bfq-29",
+      "map-92",
+      6366297
+    ],
+    [
+      "fast2bfq-30",
+      "map-93",
+      6290953
+    ],
+    [
+      "fast2bfq-31",
+      "map-94",
+      6200893
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-33",
+      37169029
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-34",
+      37734592
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-35",
+      38035047
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-36",
+      38034344
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-37",
+      38034685
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-38",
+      38036525
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-39",
+      38035482
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-40",
+      38036995
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-41",
+      38036550
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-42",
+      38037426
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-43",
+      38037490
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-44",
+      37576854
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-45",
+      38036966
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-46",
+      38034171
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-47",
+      38025822
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-48",
+      38027504
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-49",
+      38026460
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-50",
+      38025797
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-51",
+      38023967
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-52",
+      38024971
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-53",
+      38022820
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-54",
+      38018160
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-55",
+      37573446
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-56",
+      17653324
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-57",
+      37570454
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-58",
+      37567303
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-59",
+      37566413
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-60",
+      37566299
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-61",
+      37568105
+    ],
+    [
+      "fastqsplit-32",
+      "filtercontams-62",
+      37566626
+    ],
+    [
+      "filtercontams-33",
+      "sol2sanger-96",
+      32205372
+    ],
+    [
+      "filtercontams-34",
+      "sol2sanger-97",
+      32367191
+    ],
+    [
+      "filtercontams-35",
+      "sol2sanger-98",
+      32919672
+    ],
+    [
+      "filtercontams-36",
+      "sol2sanger-99",
+      32913959
+    ],
+    [
+      "filtercontams-37",
+      "sol2sanger-100",
+      33147309
+    ],
+    [
+      "filtercontams-38",
+      "sol2sanger-101",
+      33172237
+    ],
+    [
+      "filtercontams-39",
+      "sol2sanger-102",
+      33234658
+    ],
+    [
+      "filtercontams-40",
+      "sol2sanger-103",
+      33174156
+    ],
+    [
+      "filtercontams-41",
+      "sol2sanger-104",
+      33069006
+    ],
+    [
+      "filtercontams-42",
+      "sol2sanger-105",
+      33648443
+    ],
+    [
+      "filtercontams-43",
+      "sol2sanger-106",
+      33256935
+    ],
+    [
+      "filtercontams-44",
+      "sol2sanger-107",
+      32507716
+    ],
+    [
+      "filtercontams-45",
+      "sol2sanger-108",
+      33176397
+    ],
+    [
+      "filtercontams-46",
+      "sol2sanger-109",
+      33090517
+    ],
+    [
+      "filtercontams-47",
+      "sol2sanger-110",
+      33066483
+    ],
+    [
+      "filtercontams-48",
+      "sol2sanger-111",
+      33146374
+    ],
+    [
+      "filtercontams-49",
+      "sol2sanger-112",
+      33063254
+    ],
+    [
+      "filtercontams-50",
+      "sol2sanger-113",
+      33230503
+    ],
+    [
+      "filtercontams-51",
+      "sol2sanger-114",
+      33128805
+    ],
+    [
+      "filtercontams-52",
+      "sol2sanger-115",
+      33030391
+    ],
+    [
+      "filtercontams-53",
+      "sol2sanger-116",
+      32950397
+    ],
+    [
+      "filtercontams-54",
+      "sol2sanger-117",
+      32858072
+    ],
+    [
+      "filtercontams-55",
+      "sol2sanger-118",
+      32484944
+    ],
+    [
+      "filtercontams-56",
+      "sol2sanger-119",
+      15233926
+    ],
+    [
+      "filtercontams-57",
+      "sol2sanger-120",
+      32562965
+    ],
+    [
+      "filtercontams-58",
+      "sol2sanger-121",
+      32591643
+    ],
+    [
+      "filtercontams-59",
+      "sol2sanger-122",
+      32608435
+    ],
+    [
+      "filtercontams-60",
+      "sol2sanger-123",
+      32408016
+    ],
+    [
+      "filtercontams-61",
+      "sol2sanger-124",
+      32453951
+    ],
+    [
+      "filtercontams-62",
+      "sol2sanger-125",
+      31996828
+    ],
+    [
+      "mapmerge-63",
+      "chr21-1",
+      78986931
+    ],
+    [
+      "mapmerge-64",
+      "mapmerge-63",
+      78986931
+    ],
+    [
+      "map-65",
+      "mapmerge-64",
+      3043632
+    ],
+    [
+      "map-66",
+      "mapmerge-64",
+      2547014
+    ],
+    [
+      "map-67",
+      "mapmerge-64",
+      2573307
+    ],
+    [
+      "map-68",
+      "mapmerge-64",
+      2571831
+    ],
+    [
+      "map-69",
+      "mapmerge-64",
+      2644220
+    ],
+    [
+      "map-70",
+      "mapmerge-64",
+      2591502
+    ],
+    [
+      "map-71",
+      "mapmerge-64",
+      2667096
+    ],
+    [
+      "map-72",
+      "mapmerge-64",
+      2703191
+    ],
+    [
+      "map-73",
+      "mapmerge-64",
+      2696279
+    ],
+    [
+      "map-74",
+      "mapmerge-64",
+      2801273
+    ],
+    [
+      "map-75",
+      "mapmerge-64",
+      2817230
+    ],
+    [
+      "map-76",
+      "mapmerge-64",
+      2970155
+    ],
+    [
+      "map-77",
+      "mapmerge-64",
+      2873198
+    ],
+    [
+      "map-78",
+      "mapmerge-64",
+      2895317
+    ],
+    [
+      "map-79",
+      "mapmerge-64",
+      3072560
+    ],
+    [
+      "map-80",
+      "mapmerge-64",
+      2899828
+    ],
+    [
+      "map-81",
+      "mapmerge-64",
+      2814232
+    ],
+    [
+      "map-82",
+      "mapmerge-64",
+      2846506
+    ],
+    [
+      "map-83",
+      "mapmerge-64",
+      2793100
+    ],
+    [
+      "map-84",
+      "mapmerge-64",
+      2762926
+    ],
+    [
+      "map-85",
+      "mapmerge-64",
+      2722305
+    ],
+    [
+      "map-86",
+      "mapmerge-64",
+      2716402
+    ],
+    [
+      "map-87",
+      "mapmerge-64",
+      2857664
+    ],
+    [
+      "map-88",
+      "mapmerge-64",
+      1264441
+    ],
+    [
+      "map-89",
+      "mapmerge-64",
+      2894696
+    ],
+    [
+      "map-90",
+      "mapmerge-64",
+      2776866
+    ],
+    [
+      "map-91",
+      "mapmerge-64",
+      2731401
+    ],
+    [
+      "map-92",
+      "mapmerge-64",
+      2726905
+    ],
+    [
+      "map-93",
+      "mapmerge-64",
+      2629666
+    ],
+    [
+      "map-94",
+      "mapmerge-64",
+      2604913
+    ],
+    [
+      "sol2sanger-96",
+      "fast2bfq-2",
+      23818454
+    ],
+    [
+      "sol2sanger-97",
+      "fast2bfq-3",
+      23820036
+    ],
+    [
+      "sol2sanger-98",
+      "fast2bfq-4",
+      24165899
+    ],
+    [
+      "sol2sanger-99",
+      "fast2bfq-5",
+      24161707
+    ],
+    [
+      "sol2sanger-100",
+      "fast2bfq-6",
+      24332869
+    ],
+    [
+      "sol2sanger-101",
+      "fast2bfq-7",
+      24351031
+    ],
+    [
+      "sol2sanger-102",
+      "fast2bfq-8",
+      24396753
+    ],
+    [
+      "sol2sanger-103",
+      "fast2bfq-9",
+      24352169
+    ],
+    [
+      "sol2sanger-104",
+      "fast2bfq-10",
+      24275288
+    ],
+    [
+      "sol2sanger-105",
+      "fast2bfq-11",
+      24700690
+    ],
+    [
+      "sol2sanger-106",
+      "fast2bfq-12",
+      24413056
+    ],
+    [
+      "sol2sanger-107",
+      "fast2bfq-13",
+      23957517
+    ],
+    [
+      "sol2sanger-108",
+      "fast2bfq-14",
+      24353912
+    ],
+    [
+      "sol2sanger-109",
+      "fast2bfq-15",
+      24292098
+    ],
+    [
+      "sol2sanger-110",
+      "fast2bfq-16",
+      24276609
+    ],
+    [
+      "sol2sanger-111",
+      "fast2bfq-17",
+      24334805
+    ],
+    [
+      "sol2sanger-112",
+      "fast2bfq-18",
+      24273569
+    ],
+    [
+      "sol2sanger-113",
+      "fast2bfq-19",
+      24396457
+    ],
+    [
+      "sol2sanger-114",
+      "fast2bfq-20",
+      24322281
+    ],
+    [
+      "sol2sanger-115",
+      "fast2bfq-21",
+      24250105
+    ],
+    [
+      "sol2sanger-116",
+      "fast2bfq-22",
+      24191500
+    ],
+    [
+      "sol2sanger-117",
+      "fast2bfq-23",
+      24124415
+    ],
+    [
+      "sol2sanger-118",
+      "fast2bfq-24",
+      23940700
+    ],
+    [
+      "sol2sanger-119",
+      "fast2bfq-25",
+      11184695
+    ],
+    [
+      "sol2sanger-120",
+      "fast2bfq-26",
+      23998674
+    ],
+    [
+      "sol2sanger-121",
+      "fast2bfq-27",
+      24019958
+    ],
+    [
+      "sol2sanger-122",
+      "fast2bfq-28",
+      24033161
+    ],
+    [
+      "sol2sanger-123",
+      "fast2bfq-29",
+      23884965
+    ],
+    [
+      "sol2sanger-124",
+      "fast2bfq-30",
+      23918705
+    ],
+    [
+      "sol2sanger-125",
+      "fast2bfq-31",
+      23581614
+    ]
+  ]
+}

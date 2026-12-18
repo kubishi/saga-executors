@@ -1,0 +1,180 @@
+{
+  "name": "long-srasearch",
+  "source": "srasearch-10a.json, task times x0.25, file sizes x0.25",
+  "tasks": {
+    "bowtie2-1": 21.12575,
+    "fasterq-dump-2": 104.94025,
+    "fasterq-dump-3": 176.554,
+    "fasterq-dump-4": 161.99575,
+    "fasterq-dump-5": 99.3195,
+    "bowtie2-6": 7.97575,
+    "bowtie2-7": 10.83675,
+    "fasterq-dump-8": 155.155,
+    "fasterq-dump-9": 224.21675,
+    "bowtie2-10": 13.53425,
+    "merge-11": 0.02875,
+    "bowtie2-12": 16.9145,
+    "fasterq-dump-13": 230.31,
+    "bowtie2-14": 11.206,
+    "bowtie2-build-15": 1.588,
+    "bowtie2-16": 16.21775,
+    "bowtie2-17": 11.8905,
+    "fasterq-dump-18": 209.871,
+    "bowtie2-19": 14.31,
+    "bowtie2-20": 12.114,
+    "fasterq-dump-21": 113.11975,
+    "fasterq-dump-22": 135.97075
+  },
+  "edges": [
+    [
+      "bowtie2-build-15",
+      "bowtie2-7",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-6",
+      2131641.5
+    ],
+    [
+      "bowtie2-7",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-8",
+      "bowtie2-19",
+      244999592.0
+    ],
+    [
+      "bowtie2-19",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-21",
+      "bowtie2-20",
+      172893572.0
+    ],
+    [
+      "fasterq-dump-13",
+      "bowtie2-1",
+      446289352.0
+    ],
+    [
+      "bowtie2-14",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-22",
+      "bowtie2-17",
+      209445892.0
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-10",
+      2131641.5
+    ],
+    [
+      "bowtie2-1",
+      "merge-11",
+      85.0
+    ],
+    [
+      "bowtie2-20",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-9",
+      "bowtie2-10",
+      367380872.0
+    ],
+    [
+      "bowtie2-6",
+      "merge-11",
+      84.75
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-1",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-20",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-14",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-16",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-17",
+      2131641.5
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-19",
+      2131641.5
+    ],
+    [
+      "fasterq-dump-3",
+      "bowtie2-16",
+      290982872.0
+    ],
+    [
+      "bowtie2-12",
+      "merge-11",
+      85.0
+    ],
+    [
+      "bowtie2-10",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-4",
+      "bowtie2-7",
+      323012352.0
+    ],
+    [
+      "fasterq-dump-18",
+      "bowtie2-12",
+      352037852.0
+    ],
+    [
+      "fasterq-dump-2",
+      "bowtie2-14",
+      138652512.0
+    ],
+    [
+      "bowtie2-16",
+      "merge-11",
+      85.0
+    ],
+    [
+      "bowtie2-build-15",
+      "bowtie2-12",
+      2131641.5
+    ],
+    [
+      "bowtie2-17",
+      "merge-11",
+      85.0
+    ],
+    [
+      "fasterq-dump-5",
+      "bowtie2-6",
+      123852900.0
+    ]
+  ]
+}
