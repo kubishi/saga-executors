@@ -1,0 +1,7 @@
+{
+  "instance": "graphs/e3-epigenomics-l-g0p5-hi.json",
+  "scheduler": "heft",
+  "mode": "cpu",
+  "model": {"cores": 8},
+  "mem": "2G"
+}

@@ -1,0 +1,1 @@
+{"instance": "graphs/smoke.json", "scheduler": "heft", "mode": "sleep", "model": {"cores": 8}, "mem": "2G"}

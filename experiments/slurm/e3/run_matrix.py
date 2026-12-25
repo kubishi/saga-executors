@@ -61,9 +61,9 @@ def in_subset(stem: str, subset: str, meta: dict) -> bool:
     raise ValueError(f"unknown subset {subset!r}")
 
 
-def select(subset: str, only: list[str] | None) -> list[Path]:
+def select(subset: str, only: list[str] | None, runs: Path = RUNS) -> list[Path]:
     meta = graph_meta()
-    files = [p for p in sorted(RUNS.glob("*.json")) if in_subset(p.stem, subset, meta)]
+    files = [p for p in sorted(runs.glob("*.json")) if in_subset(p.stem, subset, meta)]
     if only:
         files = [p for p in files if any(fnmatch.fnmatch(p.stem, pat) for pat in only)]
     return files
@@ -188,9 +188,10 @@ def main() -> int:
     ap.add_argument("--estimate", action="store_true", help="offline time estimate, then exit")
     ap.add_argument("--validate", action="store_true", help="offline dry run of every selected run file, then exit")
     ap.add_argument("--list", action="store_true", help="print the selected runs (and which are done), then exit")
+    ap.add_argument("--runs", type=Path, default=RUNS, help="folder of run files")
     args = ap.parse_args()
 
-    files = select(args.subset, args.only)
+    files = select(args.subset, args.only, args.runs)
     if not files:
         sys.exit("no run files selected (make them with experiments/slurm/e3/make_graphs.py)")
     if args.estimate:
